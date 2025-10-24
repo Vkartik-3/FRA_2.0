@@ -1,0 +1,34 @@
+district,round,candidate,party,votes,status,quota,action
+13,1,D13-1 (DEM),DEM,62839.0,active,106073,Eliminated: G13-1 (GRN). Transferred votes.
+13,1,R13-3 (GOP),GOP,66301.0,active,106073,Eliminated: G13-1 (GRN). Transferred votes.
+13,1,D13-2 (DEM),DEM,62861.0,active,106073,Eliminated: G13-1 (GRN). Transferred votes.
+13,1,D13-3 (DEM),DEM,62716.0,active,106073,Eliminated: G13-1 (GRN). Transferred votes.
+13,1,L13-1 (LIB),LIB,19814.0,active,106073,Eliminated: G13-1 (GRN). Transferred votes.
+13,1,R13-1 (GOP),GOP,66799.0,active,106073,Eliminated: G13-1 (GRN). Transferred votes.
+13,1,R13-2 (GOP),GOP,66634.0,active,106073,Eliminated: G13-1 (GRN). Transferred votes.
+13,1,G13-1 (GRN),GRN,16324.0,eliminated,106073,Eliminated: G13-1 (GRN). Transferred votes.
+13,2,D13-1 (DEM),DEM,65776.0,active,106073,Eliminated: L13-1 (LIB). Transferred votes.
+13,2,R13-3 (GOP),GOP,68217.0,active,106073,Eliminated: L13-1 (LIB). Transferred votes.
+13,2,D13-2 (DEM),DEM,65732.0,active,106073,Eliminated: L13-1 (LIB). Transferred votes.
+13,2,D13-3 (DEM),DEM,65671.0,active,106073,Eliminated: L13-1 (LIB). Transferred votes.
+13,2,L13-1 (LIB),LIB,21691.0,eliminated,106073,Eliminated: L13-1 (LIB). Transferred votes.
+13,2,R13-1 (GOP),GOP,68654.0,active,106073,Eliminated: L13-1 (LIB). Transferred votes.
+13,2,R13-2 (GOP),GOP,68547.0,active,106073,Eliminated: L13-1 (LIB). Transferred votes.
+13,3,D13-1 (DEM),DEM,68407.0,active,106073,Eliminated: D13-3 (DEM). Transferred votes.
+13,3,R13-3 (GOP),GOP,72785.0,active,106073,Eliminated: D13-3 (DEM). Transferred votes.
+13,3,D13-2 (DEM),DEM,68418.0,active,106073,Eliminated: D13-3 (DEM). Transferred votes.
+13,3,D13-3 (DEM),DEM,68266.0,eliminated,106073,Eliminated: D13-3 (DEM). Transferred votes.
+13,3,R13-2 (GOP),GOP,73153.0,active,106073,Eliminated: D13-3 (DEM). Transferred votes.
+13,3,R13-1 (GOP),GOP,73259.0,active,106073,Eliminated: D13-3 (DEM). Transferred votes.
+13,4,D13-1 (DEM),DEM,97168.0,active,106073,Eliminated: R13-3 (GOP). Transferred votes.
+13,4,R13-3 (GOP),GOP,76319.0,eliminated,106073,Eliminated: R13-3 (GOP). Transferred votes.
+13,4,D13-2 (DEM),DEM,97318.0,active,106073,Eliminated: R13-3 (GOP). Transferred votes.
+13,4,R13-2 (GOP),GOP,76693.0,active,106073,Eliminated: R13-3 (GOP). Transferred votes.
+13,4,R13-1 (GOP),GOP,76790.0,active,106073,Eliminated: R13-3 (GOP). Transferred votes.
+13,5,D13-1 (DEM),DEM,102471.0,active,106073,"Elected: R13-2 (GOP), R13-1 (GOP). Transferred surplus."
+13,5,D13-2 (DEM),DEM,102613.0,active,106073,"Elected: R13-2 (GOP), R13-1 (GOP). Transferred surplus."
+13,5,R13-2 (GOP),GOP,109673.0,elected,106073,"Elected: R13-2 (GOP), R13-1 (GOP). Transferred surplus."
+13,5,R13-1 (GOP),GOP,109531.0,elected,106073,"Elected: R13-2 (GOP), R13-1 (GOP). Transferred surplus."
+13,6,D13-1 (DEM),DEM,103983.27609120042,eliminated,106073,Eliminated: D13-1 (DEM). Transferred votes.
+13,6,D13-2 (DEM),DEM,104115.77835293904,active,106073,Eliminated: D13-1 (DEM). Transferred votes.
+13,7,D13-2 (DEM),DEM,193537.52295920506,elected,106073,Elected: D13-2 (DEM). Transferred surplus.

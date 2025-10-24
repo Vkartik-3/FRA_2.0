@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3:*)",
+      "Bash(./venv/bin/pip:*)",
+      "Bash(./venv/bin/pip install -e .)",
+      "Bash(./venv/bin/python:*)",
+      "Bash(mkdir:*)",
+      "Bash(chmod:*)",
+      "Bash(curl:*)",
+      "Bash(unzip:*)",
+      "Bash(cat:*)",
+      "Bash(source venv/bin/activate)",
+      "Bash(pip install:*)",
+      "Bash(source ../venv/bin/activate)",
+      "Bash(python preprocess_nc_data.py:*)",
+      "Bash(python rcv_simulation.py:*)",
+      "Bash(tee:*)",
+      "Bash(timeout 600 python:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

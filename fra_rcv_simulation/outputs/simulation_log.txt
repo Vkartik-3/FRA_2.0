@@ -1,0 +1,96 @@
+
+================================================================================
+RANKED-CHOICE VOTING SIMULATION
+Fair Representation Act of 2025 - Title I
+================================================================================
+Configuration:
+  State: North Carolina
+  RCV Type: multi
+  Seats per district: 3
+  Random seed: 42
+================================================================================
+
+================================================================================
+LOADING NORTH CAROLINA PRECINCT DATA
+================================================================================
+✓ Loading preprocessed real data from ../data/nc_precincts_processed.geojson
+✓ Loaded 2,653 precincts with real NC 2020 Census data
+
+Validating data...
+Validation complete. 2653 precincts ready.
+
+================================================================================
+DATA SUMMARY - NORTH CAROLINA PRECINCTS
+================================================================================
+
+Total precincts: 2,653
+Total population: 10,439,384
+Total voting-age population: 8,155,099
+Total votes cast: 5,540,470
+
+--- STATEWIDE VOTE SHARES ---
+Democratic:   47.88%
+Republican:   49.46%
+Libertarian:  1.98%
+Green:        0.98%
+
+--- STATEWIDE DEMOGRAPHICS (% of total population) ---
+White:        60.46%
+Black:        20.19%
+Hispanic:     10.72%
+Asian:        3.26%
+
+--- DISTRICT BREAKDOWN ---
+          pop_total  total_votes  dem_share
+district                                   
+1            783522       434222  41.981751
+2            785269       416308  42.379440
+3            783944       414149  48.688033
+4            783219       419301  52.731093
+5            784972       416172  51.367704
+6            784943       413935  50.446085
+7            786836       414569  44.945715
+8            784078       411235  56.254453
+9            783391       424383  48.630836
+10           783624       416556  46.067275
+11           783832       417239  42.412862
+12           786696       392104  50.123182
+13           786057       422739  46.828421
+14           239001       127558  48.275294
+================================================================================
+
+
+================================================================================
+PROCESSING DISTRICT 1
+================================================================================
+Candidates: D1-1 (DEM), D1-2 (DEM), D1-3 (DEM), R1-1 (GOP), R1-2 (GOP), R1-3 (GOP), L1-1 (LIB), G1-1 (GRN)
+
+Generating ballots for District 1...
+District 1:   0%|          | 0/207 [00:00<?, ?it/s]District 1:   5%|▍         | 10/207 [00:00<00:02, 96.83it/s]District 1:  11%|█         | 23/207 [00:00<00:01, 113.88it/s]District 1:  19%|█▉        | 40/207 [00:00<00:01, 136.75it/s]District 1:  29%|██▉       | 60/207 [00:00<00:00, 158.69it/s]District 1:  37%|███▋      | 76/207 [00:00<00:00, 146.25it/s]District 1:  48%|████▊     | 99/207 [00:00<00:00, 171.32it/s]District 1:  57%|█████▋    | 117/207 [00:00<00:00, 154.97it/s]District 1:  69%|██████▉   | 143/207 [00:00<00:00, 184.01it/s]District 1:  79%|███████▊  | 163/207 [00:01<00:00, 138.22it/s]District 1:  86%|████████▋ | 179/207 [00:01<00:00, 140.09it/s]District 1:  98%|█████████▊| 203/207 [00:01<00:00, 163.87it/s]District 1: 100%|██████████| 207/207 [00:01<00:00, 155.45it/s]
+Traceback (most recent call last):
+  File "/Users/kartikvadhawana/Desktop/FRA/GerryChain/fra_rcv_simulation/scripts/rcv_simulation.py", line 1463, in main
+    simulation.run()
+    ~~~~~~~~~~~~~~^^
+  File "/Users/kartikvadhawana/Desktop/FRA/GerryChain/fra_rcv_simulation/scripts/rcv_simulation.py", line 1374, in run
+    winners, rounds = tabulator.tabulate(ballots, candidates)
+                      ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kartikvadhawana/Desktop/FRA/GerryChain/fra_rcv_simulation/scripts/rcv_simulation.py", line 749, in tabulate
+    self._print_round(round_data)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "/Users/kartikvadhawana/Desktop/FRA/GerryChain/fra_rcv_simulation/scripts/rcv_simulation.py", line 835, in _print_round
+    print(f"  {symbol} {candidate:20s} {votes:8.1f} votes ({pct:5.1f}% of quota) {quota_bar}")
+                       ^^^^^^^^^^^^^^^
+TypeError: unsupported format string passed to Candidate.__format__
+Generated 435,219 ballots for District 1
+
+================================================================================
+MULTI-SEAT STV TABULATION (3 seats)
+================================================================================
+Droop Quota: 108,805 votes
+Total ballots: 435,219
+================================================================================
+
+--- Round 1 ---
+
+
+ERROR: unsupported format string passed to Candidate.__format__
